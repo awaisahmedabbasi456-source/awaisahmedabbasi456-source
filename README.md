@@ -1,42 +1,38 @@
-<a href="https://github.com/awaisahmedabbasi456-source"><img src="hero.svg" width="100%" alt="Awais Ahmed Abbasi — Flutter, Dart and full-stack developer. Photo space reserved." /></a>
-
-<p align="center">
-  <a href="mailto:awaisahmedabbasi456@gmail.com"><img src="https://img.shields.io/badge/Gmail-awaisahmedabbasi456-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/awaisahmedabbasi456-source"><img src="https://img.shields.io/badge/GitHub-awaisahmedabbasi456--source-C792EA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/awaisahmedabbasi456-source?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0D0D1A?style=for-the-badge&logo=git&logoColor=C792EA" alt="Repositories" /></a>
-</p>
+<a href="https://www.linkedin.com/in/awais-ahmed-71774830a/"><img src="hero.svg" width="100%" alt="Awais Ahmed Abbasi — CS student at BIIT Rawalpindi specializing in AI, Flutter, Computer Vision and Machine Learning" /></a>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=2500&pause=700&color=6C63FF&center=true&vCenter=true&width=680&lines=Building+Flutter+%26+Dart+Mobile+Apps+%F0%9F%9A%80;FastAPI+%7C+Python+%7C+REST+Backends;Quranic+Chatbot+%E2%9C%A8+Android+%2B+AI;Open+to+Collaboration+%26+New+Ideas)](https://git.io/typing-svg)
+<img src="typing.svg" width="760" alt="Building Flutter and Dart mobile apps, AI and computer vision, FastAPI backends, open to collaboration" />
+
+<a href="https://www.linkedin.com/in/awais-ahmed-71774830a/">LinkedIn</a> · <a href="mailto:awaisahmedabbasi456@gmail.com">Email</a> · <a href="https://github.com/awaisahmedabbasi456-source?tab=repositories">Repositories</a>
 
 </div>
 
-[![divider_cyber_cycle](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/HiradEmami/readme-ux-kit)
+<img src="divider.svg" width="100%" alt="Animated divider" />
 
 ## ✨ About Me
 
 > *"I build apps that feel fast, look clean, and actually help people."*
 
-- 👋 **Hi, I'm Awais Ahmed Abbasi** — a Flutter &amp; full-stack developer
-- 📱 **Mobile First**: Android apps in Flutter &amp; Dart with polished UI/UX
-- ⚙️ **Backend**: Python &amp; FastAPI services, REST APIs, deployment on Vercel
-- 🤖 **Currently Building**: Quranic Chatbot — read, listen, search and ask questions about the Holy Quran
-- 🌱 **Exploring**: AI-powered mobile experiences &amp; modern app architecture
+- 👋 **Hi, I'm Awais Ahmed Abbasi** — CS student at **Barani Institute of Information Technology, Rawalpindi** (Specialization in AI), based in **Rawalpindi, Punjab, Pakistan**
+- 🤝 **Team Projects**: Smart Resume Analyzer (AI CV screening + HR interviews) built together with [Sammar Abbas](https://github.com/sammar-abbas-shah), [Abdullah](https://github.com/abdullah2417) &amp; [Rafay](https://github.com/Rafayakhlaq)
+- 📱 **Mobile &amp; UI**: Flutter, Dart, React Native, Android &amp; Figma — [ToyShare](https://github.com/awaisahmedabbasi456-source/toyshare), [Quran_APP](https://github.com/awaisahmedabbasi456-source/Quran_APP), [LPG Booking Design](https://github.com/awaisahmedabbasi456-source/lpg-booking-system)
+- 🧠 **AI / ML**: Computer Vision, Machine Learning, NLP, scikit-learn &amp; Emotion Detector
+- ⚙️ **Backend &amp; Data**: Python, FastAPI, Flask API, MySQL, SQLite &amp; Vercel
+- 🧩 **Semester Builds**: Electricity Billing System (C# WinForms), NLP notebooks, React Native coursework, Parking Lot Management (Java)
+- 🔗 **LinkedIn**: [linkedin.com/in/awais-ahmed-71774830a](https://www.linkedin.com/in/awais-ahmed-71774830a/)
 - 📫 **Contact**: [awaisahmedabbasi456@gmail.com](mailto:awaisahmedabbasi456@gmail.com)
 
-<img src="divider.svg" width="100%" alt="Animated cosmic divider" />
+<img src="divider.svg" width="100%" alt="Animated divider" />
 
 ## 📊 GitHub Overview
 
 <div align="center">
 
-<!-- Streak — demolab -->
 <img src="https://streak-stats.demolab.com?user=awaisahmedabbasi456-source&hide_border=true&background=0D0D1A&ring=6C63FF&fire=C792EA&currStreakLabel=C792EA&sideLabels=C792EA&dates=FFFFFF&stroke=6C63FF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
 <br/><br/>
 
-<!-- Stats cards via github-profile-summary-cards -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=awaisahmedabbasi456-source&theme=midnight_purple" alt="Profile Summary" />
 
 <br/>
@@ -45,46 +41,33 @@
 &nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=awaisahmedabbasi456-source&theme=midnight_purple" alt="Most Commit Language" />
 
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=awaisahmedabbasi456-source&theme=midnight_purple" alt="Stats" />
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=awaisahmedabbasi456-source&theme=midnight_purple&utcOffset=5" alt="Productive Time" />
-
 </div>
 
-[![divider_data_capsul](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/HiradEmami/readme-ux-kit)
+<img src="divider.svg" width="100%" alt="Animated divider" />
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Languages
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Mobile &amp; Frontend
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Backend &amp; APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-6C63FF?style=for-the-badge&logo=json&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="skills.svg" width="100%" alt="Tech stack: Dart, Python, Java, C#, JavaScript, TypeScript, Flutter, React Native, Android, Figma, Firebase, FastAPI, Flask, MySQL, scikit-learn, SQL Server, Vercel, SQLite, Git, GitHub, VS Code, Linux" />
 
 </div>
 
-[![divider_circuit_pulse_bar](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/HiradEmami/readme-ux-kit)
+<img src="divider.svg" width="100%" alt="Animated divider" />
 
 ## 📁 Featured Projects
+
+### 🤝 [smart-resume-analyzer-hr-interview](https://github.com/awaisahmedabbasi456-source/smart-resume-analyzer-hr-interview) — *Team Project*
+> AI resume screening and HR interview platform built with Sammar Abbas, Abdullah &amp; Rafay
+
+| Feature | Technology |
+|---------|------------|
+| 📱 Cross-platform mobile app (Android &amp; iOS) | React Native CLI (JSX) |
+| 🧠 CV classification, matching &amp; AI interview scoring | Python · NLP / ML · FastAPI |
+| 🗄️ Jobs, candidates &amp; interview history | SQLite · REST API |
+| 🎨 Stitch mobile designs &amp; database ERD | Figma · Stitch |
+
+---
 
 ### 📱 [Quran_APP](https://github.com/awaisahmedabbasi456-source/Quran_APP) — *Flutter Android App*
 > Quranic Chatbot — read, listen to, search and ask questions about the Holy Quran
@@ -94,38 +77,39 @@
 | 📖 Quran reading &amp; audio playback | Flutter · Dart |
 | 🔍 Search &amp; Q&amp;A chatbot | FastAPI · Python |
 | ☁️ Backend hosted on Vercel | FastAPI · Vercel |
-| 📘 Setup handbook &amp; code guides | Markdown · PDF / DOCX |
-
-**Stack**: `Dart` · `Flutter` · `Python` · `FastAPI` · `Vercel`
 
 ---
 
-### 🤖 [Quranic_Bort](https://github.com/awaisahmedabbasi456-source/Quranic_Bort) &amp; [Quranic_bot](https://github.com/awaisahmedabbasi456-source/Quranic_bot)
-> Online chatbot client &amp; bot experiments
+### 🧩 Semester Projects
 
----
+| Project | What it is | Stack |
+|---------|------------|-------|
+| [toyshare](https://github.com/awaisahmedabbasi456-source/toyshare) | Community app to share, lend &amp; donate toys | Flutter · Dart |
+| [ElectricityBillingSystem](https://github.com/awaisahmedabbasi456-source/ElectricityBillingSystem) | Billing desktop app with customers, bills, payments &amp; roles | C# · WinForms · SQL Server |
+| [lpg-booking-system](https://github.com/awaisahmedabbasi456-source/lpg-booking-system) | LPG booking &amp; queue management UI/UX (Customer, Station, Admin) | Figma |
+| [Mobile-App-Dev-React-Native](https://github.com/awaisahmedabbasi456-source/Mobile-App-Dev-React-Native) | React Native coursework &amp; mini-projects | React Native · Kotlin · TypeScript |
+| [Natural-language-processing](https://github.com/awaisahmedabbasi456-source/Natural-language-processing) | 5th semester NLP labs &amp; Emotion Detector | Python · Jupyter |
+| [ParkingLotManagementSystem](https://github.com/awaisahmedabbasi456-source/ParkingLotManagementSystem) | Console app for parking slots, vehicles &amp; fees | Java |
+| [Quranic_Bort](https://github.com/awaisahmedabbasi456-source/Quranic_Bort) / [Quranic_bot](https://github.com/awaisahmedabbasi456-source/Quranic_bot) | Online chatbot client &amp; bot work | — |
+| [My-Project](https://github.com/awaisahmedabbasi456-source/My-Project) | University task | — |
 
-### 💻 [My-Project](https://github.com/awaisahmedabbasi456-source/My-Project)
-> University task
-
-<img src="divider.svg" width="100%" alt="Animated cosmic divider" />
+<img src="divider.svg" width="100%" alt="Animated divider" />
 
 ## 📈 Contribution Graph
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=awaisahmedabbasi456-source&bg_color=0D0D1A&color=6C63FF&line=6C63FF&point=C792EA&area=true&area_color=6C63FF&hide_border=true)](https://github-readme-activity-graph.vercel.app)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=awaisahmedabbasi456-source&bg_color=0D0D1A&color=6C63FF&line=6C63FF&point=C792EA&area=true&area_color=6C63FF&hide_border=true" alt="Contribution Activity Graph" />
 
 </div>
 
-[![divider_cyber_cycle_mirrored](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/HiradEmami/readme-ux-kit)
+<img src="divider.svg" width="100%" alt="Animated divider" />
 
 ## 🔗 Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-C792EA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/awaisahmedabbasi456-source)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awaisahmedabbasi456@gmail.com)
+<a href="https://www.linkedin.com/in/awais-ahmed-71774830a/"><strong>LinkedIn</strong></a> · <a href="https://github.com/awaisahmedabbasi456-source"><strong>GitHub</strong></a> · <a href="mailto:awaisahmedabbasi456@gmail.com"><strong>Gmail</strong></a>
 
 </div>
 
@@ -135,8 +119,6 @@
 
 <div align="center">
 
-![Visitor Badge](https://komarev.com/ghpvc/?username=awaisahmedabbasi456-source&color=6C63FF&style=flat-square&label=Profile+Views)
-
-**🚀 Flutter · Dart · Python · FastAPI · Open to collaboration**
+**🚀 Flutter · Dart · AI / ML · FastAPI · Open to collaboration**
 
 </div>
