@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="80" viewBox="0 0 1280 80" role="img" aria-label="Animated cosmic divider">
+  <defs>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0" stop-color="#6c63ff" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#6c63ff" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#c792ea" stop-opacity="1"/>
+      <stop offset="0.7" stop-color="#6c63ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#6c63ff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .spark{animation:spark 2.4s ease-in-out infinite}
+      .slide{animation:slide 6s linear infinite}
+      @keyframes spark{0%,100%{opacity:.2}50%{opacity:1}}
+      @keyframes slide{from{transform:translateX(-160px)}to{transform:translateX(1440px)}}
+    </style>
+  </defs>
+  <rect width="1280" height="80" fill="none"/>
+  <path d="M0 40H1280" stroke="url(#beam)" stroke-width="2"/>
+  <g class="slide">
+    <circle cx="80" cy="40" r="5" fill="#c792ea"/>
+    <circle cx="80" cy="40" r="12" fill="#6c63ff" fill-opacity="0.25"/>
+  </g>
+  <circle class="spark" cx="320" cy="40" r="2" fill="#c792ea"/>
+  <circle class="spark" style="animation-delay:-0.8s" cx="640" cy="40" r="2.5" fill="#ffffff"/>
+  <circle class="spark" style="animation-delay:-1.6s" cx="960" cy="40" r="2" fill="#6c63ff"/>
+</svg>

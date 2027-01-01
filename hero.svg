@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Awais Ahmed Abbasi — Flutter and Dart developer, building mobile apps and AI-powered tools. Photo slot reserved.">
+  <defs>
+    <style>
+      .up{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+      .float{animation:float 6s ease-in-out infinite}
+      .pulse{animation:pulse 2s ease-out infinite;transform-origin:center;transform-box:fill-box}
+      .twinkle{animation:twinkle 2.8s ease-in-out infinite}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+      @keyframes pulse{0%{opacity:.85;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+      @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+    </style>
+    <clipPath id="frame"><rect width="1280" height="560" rx="28"/></clipPath>
+    <radialGradient id="gIndigo" cx="0.2" cy="0.02" r="0.8">
+      <stop offset="0" stop-color="#3b5b8c" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#243556" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0d0d1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gViolet" cx="0.68" cy="1.05" r="0.6">
+      <stop offset="0" stop-color="#6c63ff" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#3e2d9c" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0d0d1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6c63ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6c63ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gName" x1="0" x2="1">
+      <stop offset="0" stop-color="#6c63ff"/>
+      <stop offset="0.55" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#c792ea"/>
+    </linearGradient>
+    <linearGradient id="gPhoto" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b35"/>
+      <stop offset="1" stop-color="#101020"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="tw0"><rect x="176" y="292" width="0" height="46">
+      <animate attributeName="width" values="0;22;44;66;88;110;132;154;176;198;220;242;264;286;308;310;310;310;0;0" keyTimes="0;0.012;0.024;0.036;0.048;0.060;0.072;0.084;0.096;0.108;0.120;0.132;0.144;0.156;0.168;0.180;0.205;0.225;0.226;1" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="tw1"><rect x="176" y="292" width="0" height="46">
+      <animate attributeName="width" values="0;0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;360;384;390;390;390;0;0" keyTimes="0;0.250;0.259;0.268;0.277;0.286;0.295;0.304;0.313;0.322;0.331;0.340;0.349;0.358;0.367;0.376;0.385;0.394;0.403;0.425;0.475;0.476;1" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="tw2"><rect x="176" y="292" width="0" height="46">
+      <animate attributeName="width" values="0;0;22;44;66;88;110;132;154;176;198;220;242;264;286;308;330;352;360;360;360;0;0" keyTimes="0;0.500;0.509;0.518;0.527;0.536;0.545;0.554;0.563;0.572;0.581;0.590;0.599;0.608;0.617;0.626;0.635;0.644;0.653;0.675;0.725;0.726;1" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="tw3"><rect x="176" y="292" width="0" height="46">
+      <animate attributeName="width" values="0;0;22;44;66;88;110;132;154;176;198;220;242;264;280;280;280;0;0" keyTimes="0;0.750;0.760;0.770;0.780;0.790;0.800;0.810;0.820;0.830;0.840;0.850;0.860;0.870;0.880;0.910;0.975;0.976;1" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="560" fill="#0d0d1a"/>
+    <rect width="1280" height="560" fill="url(#gIndigo)"/>
+    <rect width="1280" height="560" fill="url(#gViolet)"/>
+    <rect width="1280" height="560" fill="url(#grid)"/>
+
+    <!-- twinkling stars -->
+    <circle class="twinkle" cx="90" cy="120" r="1.6" fill="#c792ea"/>
+    <circle class="twinkle" style="animation-delay:-1s" cx="640" cy="70" r="1.4" fill="#ffffff"/>
+    <circle class="twinkle" style="animation-delay:-1.8s" cx="1210" cy="60" r="1.8" fill="#6c63ff"/>
+    <circle class="twinkle" style="animation-delay:-0.6s" cx="720" cy="510" r="1.4" fill="#c792ea"/>
+
+    <!-- top bar -->
+    <g class="up" style="animation-delay:.05s">
+      <rect x="48" y="40" width="48" height="48" rx="14" fill="#6c63ff"/>
+      <text x="72" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+      <text x="112" y="61" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e9ece8" text-anchor="start" letter-spacing="3">AWAIS AHMED ABBASI</text>
+      <text x="112" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#a7aeac" text-anchor="start">@awaisahmedabbasi456-source</text>
+      <rect x="944" y="44" width="288" height="40" rx="20" fill="#000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.15"/>
+      <circle cx="968" cy="64" r="5" fill="#25d366"/>
+      <circle class="pulse" cx="968" cy="64" r="5" fill="#25d366"/>
+      <text x="984" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#e9ece8" text-anchor="start">Open to collaborate</text>
+    </g>
+
+    <!-- left content -->
+    <g class="up" style="animation-delay:.1s">
+      <text x="56" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#a78bfa" text-anchor="start" letter-spacing="3">FLUTTER · DART · FULL-STACK DEVELOPER</text>
+    </g>
+    <g class="up" style="animation-delay:.25s">
+      <text x="52" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800" fill="#e9ece8" text-anchor="start" letter-spacing="-3">Meet</text>
+      <text x="333" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800" fill="url(#gName)" text-anchor="start" letter-spacing="-3">Awais</text>
+    </g>
+
+    <!-- typed line: 4 phrases, animated clip width + cursor -->
+    <text x="56" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#d5dad6" text-anchor="start">I build </text>
+    <g clip-path="url(#tw0)"><text x="176" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#a78bfa" text-anchor="start">Flutter mobile apps</text></g>
+    <g clip-path="url(#tw1)"><text x="176" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#a78bfa" text-anchor="start">Dart &amp; Android experiences</text></g>
+    <g clip-path="url(#tw2)"><text x="176" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#a78bfa" text-anchor="start">FastAPI &amp; Python backends</text></g>
+    <g clip-path="url(#tw3)"><text x="176" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#a78bfa" text-anchor="start">AI-powered products</text></g>
+    <rect x="176" y="294" width="3" height="36" fill="#a78bfa" opacity="0">
+      <animate attributeName="x" values="176;198;220;242;264;286;308;310;486;486;536;536;556;556" keyTimes="0;0.012;0.024;0.036;0.048;0.060;0.072;0.180;0.225;0.403;0.425;0.653;0.675;0.976" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;1;0;1;0;1;0;0" keyTimes="0;0.225;0.226;0.25;0.476;0.50;0.726;0.75;0.976;1" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+    </rect>
+
+    <g class="up" style="animation-delay:.35s">
+      <text x="56" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a7aeac" text-anchor="start">Crafting clean, fast, user-focused apps — from mobile UI</text>
+      <text x="56" y="404" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#a7aeac" text-anchor="start">to the APIs and intelligence that power them.</text>
+    </g>
+
+    <!-- stat tiles -->
+    <g class="up" style="animation-delay:.5s"><rect x="56" y="446" width="152" height="80" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="74" y="488" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#e9ece8">4+</text>
+      <text x="74" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#a7aeac" letter-spacing="1.5">REPOSITORIES</text></g>
+    <g class="up" style="animation-delay:.62s"><rect x="224" y="446" width="152" height="80" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="242" y="488" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#e9ece8">Flutter</text>
+      <text x="242" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#a7aeac" letter-spacing="1.5">MOBILE</text></g>
+    <g class="up" style="animation-delay:.74s"><rect x="392" y="446" width="152" height="80" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="410" y="488" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#e9ece8">FastAPI</text>
+      <text x="410" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#a7aeac" letter-spacing="1.5">BACKEND</text></g>
+    <g class="up" style="animation-delay:.86s"><rect x="560" y="446" width="152" height="80" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="578" y="488" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#e9ece8">Dart</text>
+      <text x="578" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#a7aeac" letter-spacing="1.5">LANGUAGE</text></g>
+
+    <!-- right: reserved photo space -->
+    <circle cx="1000" cy="300" r="240" fill="url(#gHalo)"/>
+    <g class="up" style="animation-delay:.3s">
+      <rect x="770" y="104" width="470" height="420" rx="28" fill="url(#gPhoto)" stroke="#6c63ff" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 8"/>
+      <circle cx="1005" cy="270" r="68" fill="#6c63ff" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="2"/>
+      <circle cx="1005" cy="248" r="24" fill="#a78bfa" fill-opacity="0.45"/>
+      <path d="M957 313c8-26 26-38 48-38s40 12 48 38" fill="#a78bfa" fill-opacity="0.45"/>
+      <text x="1005" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#e9ece8" text-anchor="middle" letter-spacing="2">PHOTO SPACE RESERVED</text>
+      <text x="1005" y="418" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#a7aeac" text-anchor="middle">Add your picture here later</text>
+    </g>
+
+    <!-- floating skill pills -->
+    <g class="float" style="animation-delay:-0s"><rect x="792" y="154" width="124" height="42" rx="21" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.2"/>
+      <text x="854" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#e9ece8" text-anchor="middle">Flutter</text></g>
+    <g class="float" style="animation-delay:-1.5s"><rect x="1100" y="138" width="126" height="42" rx="21" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.2"/>
+      <text x="1163" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#e9ece8" text-anchor="middle">Dart</text></g>
+    <g class="float" style="animation-delay:-3s"><rect x="786" y="422" width="130" height="42" rx="21" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.2"/>
+      <text x="851" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#e9ece8" text-anchor="middle">Python</text></g>
+    <g class="float" style="animation-delay:-4.5s"><rect x="1100" y="420" width="132" height="42" rx="21" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.2"/>
+      <text x="1166" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#e9ece8" text-anchor="middle">FastAPI</text></g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="559" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>
