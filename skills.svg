@@ -42,8 +42,8 @@
       <rect x="1000" y="100" width="248" height="34" rx="10" fill="#007ACC" fill-opacity="0.2" stroke="#007ACC" stroke-opacity="0.65"/><text x="1124" y="122" text-anchor="middle">VS Code</text>
       <rect x="1000" y="146" width="248" height="34" rx="10" fill="#FCC624" fill-opacity="0.16" stroke="#FCC624" stroke-opacity="0.55"/><text x="1124" y="168" text-anchor="middle" fill="#FCC624">Linux / Windows</text>
       <rect x="1000" y="192" width="248" height="60" rx="12" fill="#6c63ff" fill-opacity="0.14" stroke="#6c63ff" stroke-opacity="0.5"/>
-      <text x="1124" y="217" font-size="13" font-weight="700" fill="#e9ece8" text-anchor="middle">linkedin.com/in/</text>
-      <text x="1124" y="237" font-size="13" font-weight="600" fill="#c792ea" text-anchor="middle">awais-ahmed-71774830a</text>
+      <text x="1124" y="217" font-size="13" font-weight="700" fill="#e9ece8" text-anchor="middle">CS · Specialization in AI</text>
+      <text x="1124" y="237" font-size="13" font-weight="600" fill="#c792ea" text-anchor="middle">BIIT Rawalpindi</text>
     </g>
   </g>
 </svg>

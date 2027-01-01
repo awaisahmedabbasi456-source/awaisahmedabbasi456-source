@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="54" viewBox="0 0 760 54" role="img" aria-label="Building Flutter and Dart mobile apps, AI and computer vision, FastAPI backends, open to collaboration">
   <defs>
     <style>
-      .l0{animation:a0 14s ease-in-out infinite}
-      .l1{animation:a1 14s ease-in-out infinite}
-      .l2{animation:a2 14s ease-in-out infinite}
-      .l3{animation:a3 14s ease-in-out infinite}
-      @keyframes a0{0%,22%{opacity:1}25%,97%{opacity:0}100%{opacity:1}}
+      .l0{animation:a0 8.4s ease-in-out infinite}
+      .l1{animation:a1 8.4s ease-in-out infinite}
+      .l2{animation:a2 8.4s ease-in-out infinite}
+      .l3{animation:a3 8.4s ease-in-out infinite}
+      @keyframes a0{0%,23%{opacity:1}26%,97%{opacity:0}100%{opacity:1}}
       @keyframes a1{0%,24%{opacity:0}27%,48%{opacity:1}51%,97%{opacity:0}100%{opacity:0}}
       @keyframes a2{0%,49%{opacity:0}52%,73%{opacity:1}76%,97%{opacity:0}100%{opacity:0}}
       @keyframes a3{0%,74%{opacity:0}77%,96%{opacity:1}99%,100%{opacity:0}}

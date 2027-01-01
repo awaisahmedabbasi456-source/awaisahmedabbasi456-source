@@ -4,8 +4,6 @@
 
 <img src="typing.svg" width="760" alt="Building Flutter and Dart mobile apps, AI and computer vision, FastAPI backends, open to collaboration" />
 
-<a href="https://www.linkedin.com/in/awais-ahmed-71774830a/">LinkedIn</a> · <a href="mailto:awaisahmedabbasi456@gmail.com">Email</a> · <a href="https://github.com/awaisahmedabbasi456-source?tab=repositories">Repositories</a>
-
 </div>
 
 <img src="divider.svg" width="100%" alt="Animated divider" />
@@ -20,8 +18,6 @@
 - 🧠 **AI / ML**: Computer Vision, Machine Learning, NLP, scikit-learn &amp; Emotion Detector
 - ⚙️ **Backend &amp; Data**: Python, FastAPI, Flask API, MySQL, SQLite &amp; Vercel
 - 🧩 **Semester Builds**: Electricity Billing System (C# WinForms), NLP notebooks, React Native coursework, Parking Lot Management (Java)
-- 🔗 **LinkedIn**: [linkedin.com/in/awais-ahmed-71774830a](https://www.linkedin.com/in/awais-ahmed-71774830a/)
-- 📫 **Contact**: [awaisahmedabbasi456@gmail.com](mailto:awaisahmedabbasi456@gmail.com)
 
 <img src="divider.svg" width="100%" alt="Animated divider" />
 
@@ -109,13 +105,21 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/awais-ahmed-71774830a/"><strong>LinkedIn</strong></a> · <a href="https://github.com/awaisahmedabbasi456-source"><strong>GitHub</strong></a> · <a href="mailto:awaisahmedabbasi456@gmail.com"><strong>Gmail</strong></a>
+<img src="connect.svg" width="100%" alt="Let's connect — have a project, an idea, or just want to say hi?" />
+
+<br>
+
+<a href="https://www.linkedin.com/in/awais-ahmed-71774830a/"><img src="connect-linkedin.svg" width="296" alt="LinkedIn — awais-ahmed-71774830a" /></a>
+&nbsp;
+<a href="https://github.com/awaisahmedabbasi456-source"><img src="connect-github.svg" width="296" alt="GitHub — awaisahmedabbasi456-source" /></a>
+&nbsp;
+<a href="mailto:awaisahmedabbasi456@gmail.com"><img src="connect-gmail.svg" width="296" alt="Gmail — awaisahmedabbasi456@gmail.com" /></a>
 
 </div>
 
 <br>
 
-<img src="footer.svg" width="100%" alt="Have an idea in mind? Let's build it." />
+<img src="footer.svg" width="100%" alt="Thanks for stopping by" />
 
 <div align="center">
 
